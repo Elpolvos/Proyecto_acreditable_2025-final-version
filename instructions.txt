@@ -1,0 +1,18 @@
+Instrucciones para iniciar el programa de Alquiler de Vehículos
+
+Este es un proyecto de frontend simple. Para ejecutarlo, solo necesitas un navegador web moderno.
+
+## Cómo iniciar el programa
+
+1.  Navega a la carpeta `membresia`.
+2.  Abre el archivo `index.html` en tu navegador web preferido (por ejemplo, Google Chrome, Firefox, Safari).
+
+## Tecnologías utilizadas
+
+El proyecto está construido con las siguientes tecnologías web estándar:
+
+-   **HTML**: Para la estructura de las páginas. Los archivos tienen la extensión `.html`.
+-   **CSS**: Para los estilos y el diseño visual. Los archivos tienen la extensión `.css`.
+-   **JavaScript**: Para la interactividad y la lógica del lado del cliente. Los archivos tienen la extensión `.js`.
+
+No se requiere la instalación de ningún software adicional, servidor o dependencia para ejecutar esta aplicación.
