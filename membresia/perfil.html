@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Usuario - Alquiler de Vehículos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Perfil de Usuario</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li style="display:none;"><a href="registro.html">Registro</a></li>
+                <li style="display:none;"><a href="login.html">Iniciar Sesión</a></li>
+                <li><a href="dashboard.html">Pagina Principal</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="logout.html">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección de Información Personal -->
+        <section class="informacion-personal">
+            <h2>Información Personal</h2>
+            <div class="perfil-datos">
+                <p><strong>Nombre:</strong> <input type="text" id="user-name" disabled></p>
+                <p><strong>Correo Electrónico:</strong> <input type="email" id="user-email" disabled></p>
+                <p><strong>Teléfono:</strong> <input type="tel" id="user-phone" value="+123 456 7890" disabled></p>
+                <p><strong>Dirección:</strong> <input type="text" id="user-address" value="Calle Falsa 123, Ciudad, País" disabled></p>
+            </div>
+            <button class="btn" id="edit-profile-btn">Editar Perfil</button>
+            <button class="btn" id="save-profile-btn" style="display:none;">Guardar Cambios</button>
+        </section>
+
+        <!-- Sección de Historial de Reservas -->
+        <section class="historial-reservas">
+            <h2>Historial de Reservas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Vehículo</th>
+                        <th>Fecha de Inicio</th>
+                        <th>Fecha de Fin</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="history-reservations-body">
+                    <!-- Las filas se insertarán dinámicamente aquí -->
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Sección de Vehículos Favoritos -->
+        <section class="vehiculos-favoritos">
+            <h2>Vehículos Favoritos</h2>
+            <div class="vehiculos-grid">
+                <div class="vehiculo">
+                    <img src="css/imagenes/sedan-deportivo.jpg" alt="Sedán Deportivo">
+                    <h3>Sedán Deportivo</h3>
+                    <p>Precio: $50/día</p>
+                    <a href="reservas.html" class="btn">Reservar Ahora</a>
+                </div>
+                <div class="vehiculo">
+                    <img src="css/imagenes/suv-familiar.jpg" alt="SUV Familiar">
+                    <h3>SUV Familiar</h3>
+                    <p>Precio: $70/día</p>
+                    <a href="reservas.html" class="btn">Reservar Ahora</a>
+                </div>
+                <div class="vehiculo">
+                    <img src="css/imagenes/pickup-4x4.jpg" alt="Pickup 4x4">
+                    <h3>Pickup 4x4</h3>
+                    <p>Precio: $90/día</p>
+                    <a href="reservas.html" class="btn">Reservar Ahora</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Configuración de la Cuenta -->
+        <section class="configuracion-cuenta">
+            <h2>Configuración de la Cuenta</h2>
+            <ul>
+                <li><a href="#" id="delete-account-btn">Eliminar Cuenta</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Alquiler de Vehículos. Todos los derechos reservados.</p>
+    </footer>
+    <script src="js/auth.js" defer></script>
+    <script src="js/perfil.js" defer></script>
+</body>
+</html>

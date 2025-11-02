@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas - Alquiler de Vehículos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Reservas de Vehículos</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li style="display:none;"><a href="registro.html">Registro</a></li>
+                <li style="display:none;"><a href="login.html">Iniciar Sesión</a></li>
+                <li><a href="dashboard.html">Pagina Principal</a></li>
+                <li><a href="perfil.html">Perfil</a></li>
+                <li><a href="logout.html">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección de Reservas Activas -->
+        <section class="reservas-activas">
+            <h2>Reservas Activas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Vehículo</th>
+                        <th>Fecha de Inicio</th>
+                        <th>Fecha de Fin</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="active-reservations-body">
+                    <!-- Las filas se insertarán dinámicamente aquí -->
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Sección de Nueva Reserva -->
+        <section class="nueva-reserva">
+            <h2>Nueva Reserva</h2>
+            <form id="reservation-form">
+                <input type="hidden" id="reservation-id" name="reservation-id">
+                <label for="vehiculo">Vehículo:</label>
+                <select id="vehiculo" name="vehiculo" required>
+                    <option value="">Selecciona un vehículo</option>
+                    <option value="Sedán Deportivo">Sedán Deportivo</option>
+                    <option value="SUV Familiar">SUV Familiar</option>
+                    <option value="Pickup 4x4">Pickup 4x4</option>
+                </select>
+
+                <label for="fecha-inicio">Fecha de Inicio:</label>
+                <input type="date" id="fecha-inicio" name="fecha-inicio" required>
+
+                <label for="fecha-fin">Fecha de Fin:</label>
+                <input type="date" id="fecha-fin" name="fecha-fin" required>
+
+                <button type="submit" class="btn">Reservar Ahora</button>
+            </form>
+        </section>
+
+        <!-- Sección de Historial de Reservas -->
+        <section class="historial-reservas">
+            <h2>Historial de Reservas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Vehículo</th>
+                        <th>Fecha de Inicio</th>
+                        <th>Fecha de Fin</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="history-reservations-body">
+                    <!-- Las filas se insertarán dinámicamente aquí -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Alquiler de Vehículos. Todos los derechos reservados.</p>
+    </footer>
+    <script src="js/auth.js" defer></script>
+    <script src="js/reservas.js" defer></script>
+</body>
+</html>
